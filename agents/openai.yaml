@@ -1,0 +1,6 @@
+interface:
+  display_name: "微信 SVG 互动推文"
+  short_description: "制作适配 135 编辑器的微信互动卡片，复用实测动画并检查预览丢图与失效"
+  default_prompt: "用 $wechat-svg-interaction 制作可复制到 135 的互动推文，按微信实测结果选择动画并提供预览。"
+policy:
+  allow_implicit_invocation: true

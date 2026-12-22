@@ -1,0 +1,12 @@
+_local/
+out/
+.env*
+*.log
+__pycache__/
+*.py[cod]
+.DS_Store
+Thumbs.db
+*.zip
+*.pem
+*.key
+urls.json

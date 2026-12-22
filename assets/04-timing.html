@@ -1,0 +1,24 @@
+<section style="max-width:440px;margin:0 auto 22px"><p style="color:#19334a;font-size:16px;line-height:1.6">D1　点左球，右移时绿点随它绕行。</p>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 110" style="display:block;width:100%;background-color:#102e45;cursor:pointer">
+<g><animateTransform attributeName="transform" type="translate" values="0 0;225 0" begin="click" dur="2s" fill="freeze" ></animateTransform><g><animateTransform attributeName="transform" type="rotate" values="0 44 55;360 44 55" begin="click" dur="2s" fill="freeze" ></animateTransform><circle cx="44" cy="55" r="24" fill="#ffc75d"></circle><circle cx="78" cy="55" r="8" fill="#70dbba"></circle></g></g>
+</svg></section>
+
+<section style="max-width:440px;margin:0 auto 22px"><p style="color:#19334a;font-size:16px;line-height:1.6">D2　点右球，三个圆依次点亮。</p>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 110" style="display:block;width:100%;background-color:#102e45;cursor:pointer">
+<g opacity="0.3"><animate attributeName="opacity" from="0.3" to="1" dur="0.4s" begin="click+0s" fill="freeze"/><circle cx="55" cy="55" r="24" fill="#ffc75d"></circle><g opacity="0.3"><animate attributeName="opacity" from="0.3" to="1" dur="0.4s" begin="click+1s" fill="freeze"/><circle cx="160" cy="55" r="24" fill="#ffc75d"></circle><g opacity="0.3"><animate attributeName="opacity" from="0.3" to="1" dur="0.4s" begin="click+2s" fill="freeze"/><circle cx="265" cy="55" r="24" fill="#ffc75d"></circle></g></g></g>
+</svg></section>
+
+<section style="max-width:440px;margin:0 auto 22px"><p style="color:#19334a;font-size:16px;line-height:1.6">D3　点球，往返三次后停住。</p>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 110" style="display:block;width:100%;background-color:#102e45;cursor:pointer">
+<circle cx="44" cy="55" r="24" fill="#ffc75d"><animateTransform attributeName="transform" type="translate" values="0 0;225 0;0 0" begin="click" dur="2s" fill="freeze" repeatCount="3"></animateTransform></circle>
+</svg></section>
+
+<section style="max-width:440px;margin:0 auto 22px"><p style="color:#19334a;font-size:16px;line-height:1.6">D4　点蓝区停止自动循环，观察是否回到左端。</p>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 110" style="display:block;width:100%;background-color:#102e45;cursor:pointer">
+<g><animateTransform attributeName="transform" type="translate" values="0 0;225 0;0 0" begin="0s" dur="2s" repeatCount="indefinite" end="click"/><circle cx="44" cy="55" r="24" fill="#ffc75d"></circle><rect x="-300" width="650" height="110" fill="transparent"/></g>
+</svg></section>
+
+<section style="max-width:440px;margin:0 auto 22px"><p style="color:#19334a;font-size:16px;line-height:1.6">D5　点球后切换到后台再返回，记录继续、暂停、重置或消失。</p>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 110" style="display:block;width:100%;background-color:#102e45;cursor:pointer">
+<circle cx="44" cy="55" r="24" fill="#ffc75d"><animateTransform attributeName="transform" type="translate" values="0 0;225 0" begin="click" dur="12s" fill="freeze" ></animateTransform></circle>
+</svg></section>
